@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>2027 송림학원 중등 비교과 프로그램 설명회</title>
-<meta name="description" content="12/17(목) 오전 11시 · 송림학원 반포본원 | AI가 답을 알려주는 시대, 질문하고 탐구하는 힘이 입시 경쟁력입니다! 연사 임성은 원장·송영강 선생님">
+<meta name="description" content="12/17(목) 오전 11시 · 송림학원 반포본원 | AI가 답을 알려주는 시대, 질문하고 탐구하는 힘이 입시 경쟁력입니다! 연사 임성은 원장님·송영강 선생님">
 <!-- 카카오톡·문자 링크 미리보기 -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="송림학원">
@@ -59,7 +59,11 @@
   .info dt{font-weight:800;color:var(--green)}
   .info dd{margin:0;font-weight:600}
   .info dd small{display:block;font-weight:500;color:var(--sub);font-size:13.5px}
-  .info dd .sp{display:block;margin-top:8px}
+  .info dd .sp{display:block}
+  .info dd .sp + .sp{margin-top:4px}
+  /* 연사: 이름이 길어 '연사' 아래 전체 폭으로 펼치고, 한 사람이 한 줄에 들어가게 함 */
+  .info dd.wide{grid-column:1/-1;margin-top:-6px;padding:10px 14px;background:var(--bg);border-radius:10px}
+  .info dd.wide .sp{white-space:nowrap;font-size:min(15px,3.6vw)}
   .closing{margin:22px 0 0;text-align:center;font-size:16px;font-weight:800;line-height:1.6;color:var(--green)}
   .closing em{font-style:normal;color:var(--gold)}
   .links{display:grid;gap:8px;margin-top:18px}
@@ -223,7 +227,7 @@
       <h2>설명회 안내</h2>
       <dl class="info">
         <dt>일시</dt><dd>12월 17일 (목) 오전 11:00</dd>
-        <dt>연사</dt><dd>임성은 원장<small>시리우스 아카데미 초중고 원장</small><span class="sp">송영강 선생님</span></dd>
+        <dt>연사</dt><dd class="wide"><span class="sp">임성은 원장님(시리우스아카데미 초중고원장)</span><span class="sp">송영강 선생님(KAIST 졸)</span></dd>
         <dt>장소</dt><dd>송림학원 반포본원</dd>
         <dt>대상</dt><dd>과학토론대회·과학전람회 참가 희망 중등 학생 및 학부모</dd>
       </dl>
@@ -408,7 +412,7 @@
     title: '2027 송림학원 중등 비교과 프로그램 설명회',
     hook: 'AI가 답을 알려주는 시대, 질문하고 탐구하는 힘이 입시 경쟁력입니다!',
     schedule: ['12/17 (목) 오전 11시'],
-    speaker: '임성은 원장 · 송영강 선생님',
+    speaker: '임성은 원장님 · 송영강 선생님',
     venue: '송림학원 반포본원',
     url: 'https://songrimedu.github.io/songrim/extracurricular/',
     image: 'https://lh3.googleusercontent.com/d/1ExOeCx0UBC_-SpLTigFX-mV-Nai0jPeM=w1200'
@@ -549,9 +553,9 @@
     '송림학원에서 그 방향을 제시합니다.',
     '',
     '◆ 일시 : 12/17(목) 오전 11시',
-    '◆ 연사 : 임성은 원장',
-    '(시리우스 아카데미 초중고 원장)',
-    '송영강 선생님',
+    '◆ 연사 :',
+    '임성은 원장님(시리우스아카데미 초중고원장)',
+    '송영강 선생님(KAIST 졸)',
     '◆ 장소 : ' + SHARE.venue,
     '◆ 대상 : 과학토론대회·과학전람회 참가 희망 중등 학생 및 학부모',
     '',
